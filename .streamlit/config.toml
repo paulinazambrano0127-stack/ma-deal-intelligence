@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#0a0a0a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f3f3"
+textColor = "#0a0a0a"
+borderColor = "#c9c9c9"
+baseRadius = "none"
+font = "Inter Tight:https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&display=swap, Inter, sans-serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap, monospace"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#0a0a0a"
+textColor = "#ffffff"
+secondaryBackgroundColor = "#1c1c1c"
+borderColor = "#333333"
+
+[browser]
+gatherUsageStats = false

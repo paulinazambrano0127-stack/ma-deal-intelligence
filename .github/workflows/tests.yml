@@ -1,0 +1,26 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - name: Run tests
+        run: pytest -v
+        env:
+          # Optional: add these as repository secrets (Settings > Secrets and variables > Actions)
+          # to also run the Row Level Security integration tests against Supabase.
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          DEMO_EMAIL: ${{ secrets.DEMO_EMAIL }}
+          DEMO_PASSWORD: ${{ secrets.DEMO_PASSWORD }}
+          OTHER_EMAIL: ${{ secrets.OTHER_EMAIL }}
+          OTHER_PASSWORD: ${{ secrets.OTHER_PASSWORD }}
